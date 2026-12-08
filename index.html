@@ -46,6 +46,18 @@ button{background:transparent}
 @media(max-width:1050px){.caption h2{font-size:26px}}
 }
 #ventures:not(.playing) .on:before{display:none}
+</style><style>
+#introduction .hero__content{max-width:660px;padding:clamp(3rem,5vw,5rem) 5vw}
+#introduction .hero__headline{font-size:clamp(1.65rem,3.4vw,3.1rem);letter-spacing:-.035em}
+#introduction .hero__headline span{display:block;font-size:.57em;font-weight:400;letter-spacing:0;margin-bottom:.35em}
+#introduction .hero__sub{max-width:32rem;margin-bottom:1rem;color:#eee;line-height:1.55}
+#introduction strong{color:#d9bb7d}
+@media(max-width:850px){
+#introduction .hero__bg{height:340px;background-position:center top}
+#introduction .hero__overlay{background:linear-gradient(transparent 120px,#0d0d0d 340px)}
+#introduction .hero__content{padding:255px 7vw 5rem}
+#introduction .hero__location{display:none}
+}
 </style></head>
 <body>
 
@@ -136,18 +148,12 @@ if(reduce.matches){stop();show(0,false)}else run();
     <div class="hero__location">Brooklyn, NY</div>
 
     <div class="hero__content">
-      <p class="hero__eyebrow">Polymath. Technician. Builder.</p>
-      <h1 class="hero__headline">
-        Building <em>solutions</em><br>
-        across <em>disciplines.</em>
-      </h1>
-      <p class="hero__sub">
-        I identify real needs and turn ideas, knowledge, and experience into practical solutions across housing, technology, education, media, and community.
-      </p>
-      <div class="hero__btns">
-        <a href="#ventures" class="btn btn--white">Explore My World →</a>
-        <a href="about.html"  class="btn btn--white">About Hamza →</a>
-      </div>
+      <h2 class="hero__headline"><span>Hello, my name is</span> <em>Hamza Abdul-Mumit.</em></h2>
+      <p class="hero__sub">I am a polymath, entrepreneur and creative from Brooklyn, New York.</p>
+      <p class="hero__sub">My professional and creative pursuits span technology, real estate, photography and apparel. Each reflects a different aspect of my personality, my experiences and my approach to the world.</p>
+      <p class="hero__sub">Whether I'm developing a solution, helping someone find a home, documenting life through my lens or expressing an idea through clothing, resourcefulness and creativity are at the heart of what I do.</p>
+      <p class="hero__sub"><strong>Hamza.AM is where it all comes together.</strong></p>
+      <div class="hero__btns"><a href="about.html" class="btn btn--white">More About Hamza →</a></div>
     </div>
 
     
