@@ -17,7 +17,36 @@
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://hamza.am/#organization","name":"Hamza.AM","url":"https://hamza.am/","logo":"https://hamza.am/images/hamza-am-logo.svg"},{"@type":"Person","@id":"https://hamza.am/#hamza","name":"Hamza Abdul-Mumit","alternateName":"Hamza.AM","url":"https://hamza.am/about","sameAs":["https://www.instagram.com/the.hamza.am"],"mainEntityOfPage":"https://hamza.am/about","knowsAbout":["Real estate","Photography","Information technology"],"subjectOf":[{"@type":"WebSite","url":"https://shop.hamza.am"},{"@type":"WebSite","url":"https://tech.hamza.am"},{"@type":"WebSite","url":"https://realty.hamza.am"}]}]}</script>
   <link rel="stylesheet" href="css/style.css" />
-</head>
+<style>
+#ventures{background:#faf8f3;padding-top:60px;color:#111}
+#introduction{min-height:clamp(410px,54vh,620px)}
+#introduction .hero__headline{font-size:clamp(36px,4vw,64px)}
+#ventures{
+
+*{box-sizing:border-box}header,nav,.deck,.tourbar{display:flex;align-items:center}header,.tourbar{justify-content:space-between;padding:18px 4%}header{background:white;border-bottom:1px solid #ddd}a{color:inherit;text-decoration:none}nav{gap:3vw}nav,a,small,button,.tourbar{font:bold 12px monospace;text-transform:uppercase;letter-spacing:1px}header>a:first-child{font:1000 22px/.78 Arial;letter-spacing:-2px;text-align:right}header>a:last-child{background:#111;color:white;padding:13px}h1{text-align:center;font-size:clamp(38px,5.7vw,100px);letter-spacing:-.07em;margin:5vh 0 0}h1:before{content:"";display:block;width:54px;height:3px;background:var(--accent,#bf9851);margin:0 auto 14px}h1 span{color:var(--accent,#111)}p{text-align:center;font-size:clamp(18px,2vw,34px);font-weight:bold;margin:6px 0 4vh;letter-spacing:-.04em}.deck{gap:12px;padding:0 3%;align-items:stretch}article{position:relative;isolation:isolate;overflow:hidden;border-radius:11px;flex:1 1 0;min-width:0;height:clamp(445px,60vh,760px);background:var(--bg);color:white;transition:flex .55s;animation:rise .6s backwards;animation-delay:var(--delay)}@keyframes rise{from{opacity:0;transform:translateY(24px)}}article.on{flex:1.85}img,article:after,.hit{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 5s,opacity .7s;z-index:-2}article:after{content:"";background:linear-gradient(#0004,transparent 30%,#080808ef 84%,#090909);z-index:-1}.hit{z-index:0;background:none;border:0;cursor:pointer;text-align:left;padding:0}.hit span{position:absolute;top:20px;left:20px;border:1px solid #fff9;padding:9px;border-radius:50%;color:white;background:#1116}.on img{transform:scale(1.16)}.caption{position:absolute;bottom:22px;left:7%;width:86%;pointer-events:none}h2{font-size:clamp(19px,2.05vw,40px);letter-spacing:-.055em;margin:12px 0;overflow-wrap:anywhere}.caption div{min-height:52px;line-height:1.4;font-size:15px}.caption a{pointer-events:auto;display:flex;justify-content:space-between;align-items:center;border:1px solid #fffc;padding:12px;min-height:50px}.caption a:hover,.caption a:focus{background:white;color:#111}aside{display:none;position:absolute;top:18%;left:7%;width:86%;background:#090909d9;padding:15px;font:14px/1.6 monospace;border-left:3px solid var(--c);white-space:pre-line}.on aside{display:block}input{width:100%;accent-color:white}article:nth-child(3) img:first-child{filter:brightness(.53) saturate(.55)}.edit{clip-path:inset(0 0 0 var(--x,0%))}.model{opacity:0}.on .model{opacity:1}.tourbar{color:#666;font-size:11px}button{cursor:pointer}.tourbar button{padding:10px 16px;background:transparent;border:1px solid #999}svg{width:35px;stroke:white;fill:none;stroke-width:1.5}article:focus-within{outline:2px solid var(--c)}@media(max-width:1050px){nav{display:none}.deck{overflow:auto;scroll-snap-type:x mandatory;scrollbar-width:none}article,article.on{flex:0 0 min(83vw,390px);scroll-snap-align:center}h2{font-size:27px}.tourbar{font-size:10px}header>a:last-child{font-size:10px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.on aside{animation:reveal .65s both;pointer-events:none}aside input{pointer-events:auto}
+@keyframes reveal{from{opacity:0;transform:translateY(25px)}}
+.on:before{content:"";position:absolute;bottom:0;left:0;background:var(--c);height:5px;width:100%;transform-origin:left;animation:progress 4.5s linear both}
+@keyframes progress{from{transform:scaleX(0)}}
+.on:nth-child(2) img{transform:scale(1.35) translateX(6%)}
+.on:nth-child(4) .model{transition:opacity 1.4s,transform 4s;transform:scale(1.3)}
+.on:nth-child(4) h2{animation:reveal 1s}
+#play{background:black;color:white;padding:11px 15px}.tourbar{gap:5px;flex-wrap:wrap}.tourbar div{display:flex}img{color:transparent}
+
+.deck{position:relative}
+.caption{z-index:1}
+.caption h2{font-size:clamp(17px,1.8vw,38px);line-height:1.05}
+.caption a{font-size:clamp(10px,.85vw,15px)}
+article{min-height:490px}
+article:nth-child(3):not(.on) .edit{clip-path:none}
+aside{top:14%;line-height:1.4}
+button{background:transparent}
+.hit{position:absolute}
+@media(max-width:1050px){.caption h2{font-size:26px}}
+}
+#ventures:not(.playing) .on:before{display:none}
+</style></head>
 <body>
 
   <!-- ══════════════════════════════════════════
@@ -50,7 +79,58 @@
        SECTION: HOME / HERO
        ID: home
   ══════════════════════════════════════════ -->
-  <section class="hero" id="home">
+  <div id="home"><section id="ventures" aria-labelledby="explore-heading">
+<h1 id="explore-heading">Explore Hamza<span>.</span>AM</h1><p>Services, Projects &amp; Products.</p>
+<div class="deck"><article style="--c:#329aff;--delay:0s;--bg:#111">
+<img src="images/explore-tech.webp" alt="">
+<button class="hit" aria-label="Preview Tech.Hamza.AM" aria-expanded="false"><span>01</span></button>
+<aside>> tech.hamza.am</aside>
+<div class="caption"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5H28V22H4ZM4 22L1 27H31L28 22"/></svg><h2>Tech.Hamza.AM</h2><div></div><a href="https://tech.hamza.am" target="_blank" rel="noopener">Explore Tech  <b>→</b></a></div></article>
+<article style="--c:#c6a059;--delay:0.09s;--bg:#111">
+<img src="images/explore-realty.webp" alt="">
+<button class="hit" aria-label="Preview Realty.Hamza.AM" aria-expanded="false"><span>02</span></button>
+<aside>BED-STUY / BROOKLYN
+47 Chauncey Street
+Sold · $1,250,000</aside>
+<div class="caption"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1 16L16 3L31 16M6 12V29H13V20H19V29H26V12"/></svg><h2>Realty.Hamza.AM</h2><div></div><a href="https://realty.hamza.am" target="_blank" rel="noopener">Explore Realty  <b>→</b></a></div></article>
+<article style="--c:#ee942a;--delay:0.18s;--bg:#111">
+<img src="images/real-estate-backgrounds/brownsville-3840.jpg" alt=""><img class="edit" src="images/real-estate-backgrounds/brownsville-3840.jpg" alt="">
+<button class="hit" aria-label="Preview Listing Photos" aria-expanded="false"><span>03</span></button>
+<aside>Exposure preview<input aria-label="Compare exposure" type="range" value="50"></aside>
+<div class="caption"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 9H9L12 5H20L23 9H30V27H2ZM22 18A6 6 0 1 1 10 18A6 6 0 1 1 22 18"/></svg><h2>Listing Photos</h2><div></div><a href="https://listingphotos.hamza.am/?utm_source=hamza-am" target="_blank" rel="noopener">Portfolio &amp; Pricing  <b>→</b></a></div></article>
+<article style="--c:#cf2346;--delay:0.27s;--bg:#111">
+<img src="images/explore-statements.webp" alt=""><img class="model" src="images/work-statements.jpg" alt="">
+<button class="hit" aria-label="Preview Statements by Hamza.AM" aria-expanded="false"><span>04</span></button>
+<aside>STATEMENTS
+Forever Blessed</aside>
+<div class="caption"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 4Q16 12 21 4L31 10L26 17L23 15V29H9V15L6 17L1 10Z"/></svg><h2>Statements by Hamza.AM</h2><div></div><a href="https://shop.hamza.am" target="_blank" rel="noopener">Shop Statements  <b>→</b></a></div></article></div>
+<div class="tourbar"><button id="play">Pause tour</button><label>Hover or tap to explore</label><div><button aria-label="Previous">&larr;</button> <button aria-label="Next">&rarr;</button></div></div></section></div>
+<script>(()=>{
+const root=document.getElementById('ventures'),deck=root.querySelector('.deck'),cards=[...deck.children],play=root.querySelector('#play'),mobile=matchMedia('(max-width:1050px)'),reduce=matchMedia('(prefers-reduced-motion:reduce)');
+let current=-1,cycle,sweep,typing;
+function stop(){clearInterval(cycle);clearInterval(sweep);cycle=null;play.textContent='Replay tour';root.classList.remove('playing')}
+function show(i,scroll=true){
+clearInterval(typing);clearInterval(sweep);current=i;
+cards.forEach((el,j)=>{el.classList.toggle('on',i===j);el.querySelector('button').setAttribute('aria-expanded',i===j)});
+root.style.setProperty('--accent',cards[i].style.getPropertyValue('--c'));
+if(mobile.matches&&scroll)deck.scrollTo({left:cards[i].offsetLeft-(deck.clientWidth-cards[i].offsetWidth)/2,behavior:reduce.matches?'instant':'smooth'});
+if(i===0){const out=cards[0].querySelector('aside'),msg='> tech.hamza.am\n> loading workspace...\n✓ Redactor Pro   ✓ Network Lab';let n=0;out.textContent=msg;if(!reduce.matches)typing=setInterval(()=>{out.textContent=msg.slice(0,++n)+'_';if(n>=msg.length)clearInterval(typing)},36)}
+if(i===2&&cycle){let n=0;sweep=setInterval(()=>{range.value=50+45*Math.sin(++n/20);compare()},32)}
+}
+const range=root.querySelector('input');function compare(){cards[2].style.setProperty('--x',range.value+'%')}
+range.oninput=()=>{stop();compare()};
+function run(){stop();root.classList.add('playing');play.textContent='Pause tour';cycle=setInterval(()=>show((current+1)%4),4500);show(0)}
+play.onclick=()=>cycle?stop():run();
+cards.forEach((el,i)=>{function choose(){stop();if(current!==i)show(i,false)}
+el.onpointermove=e=>{if(e.pointerType==='mouse'&&!mobile.matches&&(e.movementX||e.movementY))choose()};
+el.querySelector('button').onclick=choose;el.onfocusin=choose});
+deck.onpointerdown=stop;
+deck.onscroll=()=>{if(!cycle&&mobile.matches){let i=cards.reduce((best,c,j)=>Math.abs(c.offsetLeft+c.offsetWidth/2-deck.scrollLeft-deck.clientWidth/2)<Math.abs(cards[best].offsetLeft+cards[best].offsetWidth/2-deck.scrollLeft-deck.clientWidth/2)?j:best,0);if(i!==current)show(i,false)}};
+root.querySelectorAll('.tourbar div button').forEach((b,j)=>b.onclick=()=>{stop();show((current+(j?1:3))%4)});
+if(mobile.matches)root.querySelector('label').textContent='Swipe or tap to explore';
+if(reduce.matches){stop();show(0,false)}else run();
+})();</script>
+<section class="hero" id="introduction">
     <div class="hero__bg"></div>
     <div class="hero__overlay"></div>
     <div class="hero__location">Brooklyn, NY</div>
@@ -70,64 +150,8 @@
       </div>
     </div>
 
-    <a href="#ventures" class="hero__scroll" aria-label="Scroll to Explore Hamza.AM">↓</a>
+    
     <div class="hero__sig">Hamza.AM</div>
-  </section>
-  <!-- END SECTION: HOME / HERO -->
-
-
-  <!-- ══════════════════════════════════════════
-       SECTION: EXPLORE HAMZA.AM
-       ID: ventures
-  ══════════════════════════════════════════ -->
-  <section class="wid" id="ventures" aria-labelledby="explore-heading">
-    <div class="wid__header">
-      <span class="gold-rule" aria-hidden="true"></span>
-      <h2 class="wid__title" id="explore-heading">Explore Hamza.AM</h2>
-      <p class="wid__subtitle">Services, Projects &amp; Products.</p>
-    </div>
-
-    <div class="wid__grid">
-      <a href="https://tech.hamza.am" class="wid__card" target="_blank" rel="noopener">
-        <img class="wid__card-bg" src="images/explore-tech.webp" alt="" width="334" height="351" loading="lazy" decoding="async" />
-        <div class="wid__card-body">
-          <svg class="wid__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="1"/><path d="m4 17-2 3v1h20v-1l-2-3M10 19h4"/></svg>
-          <h3 class="wid__card-name">Tech.Hamza.AM</h3>
-          <p class="wid__card-desc">IT Services • Cybersecurity • Support</p>
-          <span class="wid__card-link">Explore Tech <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a href="https://realty.hamza.am" class="wid__card" target="_blank" rel="noopener">
-        <img class="wid__card-bg" src="images/explore-realty.webp" alt="" width="473" height="391" loading="lazy" decoding="async" />
-        <div class="wid__card-body">
-          <svg class="wid__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 11 12 2l10 9M5 9v13h5v-7h4v7h5V9"/></svg>
-          <h3 class="wid__card-name">Realty.Hamza.AM</h3>
-          <p class="wid__card-desc">Sales • Rentals • Investment</p>
-          <span class="wid__card-link">Explore Realty <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a href="https://listingphotos.hamza.am/?utm_source=hamza-am" class="wid__card" target="_blank" rel="noopener">
-        <img class="wid__card-bg" src="images/real-estate-backgrounds/brownsville-3840.jpg" alt="" loading="lazy" decoding="async" />
-        <div class="wid__card-body">
-          <svg class="wid__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg>
-          <h3 class="wid__card-name">Listing Photos</h3>
-          <p class="wid__card-desc">Real Estate Photography • Floor Plans</p>
-          <span class="wid__card-link">Portfolio &amp; Pricing <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a href="https://shop.hamza.am" class="wid__card" target="_blank" rel="noopener">
-        <img class="wid__card-bg" src="images/explore-statements.webp" alt="" width="334" height="323" loading="lazy" decoding="async" />
-        <div class="wid__card-body">
-          <svg class="wid__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 7l-2 5 4 2 2-3v11h10V11l2 3 4-2-2-5-6-3a3 3 0 0 1-6 0Z"/></svg>
-          <h3 class="wid__card-name">Statements by Hamza.AM</h3>
-          <p class="wid__card-desc">Apparel • Culture • Expression</p>
-          <span class="wid__card-link">Shop Statements <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-    </div>
   </section>
   <!-- END SECTION: COMPANIES -->
 
