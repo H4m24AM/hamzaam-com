@@ -58,7 +58,117 @@ button{background:transparent}
 #introduction .hero__content{padding:255px 7vw 5rem}
 #introduction .hero__location{display:none}
 }
-</style></head>
+</style>  <style>
+    .contact-form--connect {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      background: #fffefa;
+      padding: clamp(28px, 4.8vw, 58px);
+      box-shadow: 0 20px 60px rgba(28, 27, 22, .055);
+    }
+    .contact-form--connect .contact-form__heading {
+      margin: 0 0 8px;
+      color: #171816;
+      font: 400 25px/1.2 Georgia, "Times New Roman", serif;
+    }
+    .contact-form--connect .contact-form__subtitle {
+      margin: 0 0 20px;
+      color: #77786f;
+      font: 14px/1.7 Arial, Helvetica, sans-serif;
+    }
+    .contact-form--connect .contact-form__row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .contact-form--connect .contact-form__group {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 20px;
+    }
+    .contact-form--connect .contact-form__group label {
+      margin-bottom: 9px;
+      color: #53544e;
+      font: 700 14px/1.4 Arial, Helvetica, sans-serif;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .contact-form--connect .contact-form__group input,
+    .contact-form--connect .contact-form__group textarea,
+    .contact-form--connect .contact-form__group select {
+      width: 100%;
+      padding: 14px 15px;
+      border: 1px solid #d8d5cb;
+      border-radius: 0;
+      background: transparent;
+      color: #171816;
+      font: 15px/1.5 Arial, Helvetica, sans-serif;
+      outline: none;
+      transition: border-color .18s ease, box-shadow .18s ease;
+    }
+    .contact-form--connect .contact-form__group input::placeholder,
+    .contact-form--connect .contact-form__group textarea::placeholder {
+      color: #929188;
+    }
+    .contact-form--connect .contact-form__group input:focus,
+    .contact-form--connect .contact-form__group textarea:focus,
+    .contact-form--connect .contact-form__group select:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px rgba(169, 133, 79, .12);
+    }
+    .contact-form--connect .contact-form__group textarea {
+      min-height: 132px;
+      resize: vertical;
+    }
+    .contact-form__submit-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .contact-form--connect .contact-form__submit-row button {
+      min-height: 52px;
+      padding: 0 23px;
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .contact-form__submit-row button:disabled { opacity: .65; cursor: wait; }
+    .contact-form__privacy {
+      max-width: 230px;
+      margin: 0;
+      color: #77786f;
+      font: 12px/1.6 Arial, Helvetica, sans-serif;
+    }
+    .contact-form__status {
+      min-height: 22px;
+      margin: 15px 0 0;
+      color: #476046;
+      font: 14px/1.6 Arial, Helvetica, sans-serif;
+    }
+    .contact-form__status[data-state="error"] { color: #9a3e35; }
+    .contact-form__honeypot {
+      position: absolute;
+      left: -10000px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    @media (max-width: 768px) {
+      .contact-form--connect { padding: 29px 23px; }
+      .contact-form--connect .contact-form__row { grid-template-columns: 1fr; gap: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .contact-form--connect *, .contact-form--connect *::before, .contact-form--connect *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
 <body>
 
   <!-- ══════════════════════════════════════════
@@ -317,37 +427,43 @@ if(reduce.matches){stop();show(0,false)}else run();
       </div>
 
       <!-- Right: form -->
-      <form class="contact-form" action="https://formsubmit.co/inquiries@hamza.am" method="POST">
-        <input type="hidden" name="_subject" value="New inquiry from Hamza.AM">
-        <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <form class="contact-form contact-form--connect" id="connect-form" novalidate>
+        <h3 class="contact-form__heading">What would you like to talk about?</h3>
+        <p class="contact-form__subtitle">Share the essentials and I’ll get back to you.</p>
+        <div class="contact-form__honeypot" aria-hidden="true">
+          <label for="cf-website">Leave this field empty</label>
+          <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
         <div class="contact-form__row">
           <div class="contact-form__group">
-            <label for="cf-name">Name</label>
-            <input type="text" id="cf-name" name="name" placeholder="Your full name" required />
+            <label for="cf-name">Your name</label>
+            <input type="text" id="cf-name" name="fullName" autocomplete="name" placeholder="Name" required>
           </div>
           <div class="contact-form__group">
-            <label for="cf-email">Email</label>
-            <input type="email" id="cf-email" name="email" placeholder="your@email.com" required />
+            <label for="cf-email">Email address</label>
+            <input type="email" id="cf-email" name="email" autocomplete="email" placeholder="you@example.com" required>
           </div>
         </div>
         <div class="contact-form__group">
-          <label for="cf-subject">Subject</label>
-          <select id="cf-subject" name="subject">
+          <label for="cf-subject">What would you like to discuss?</label>
+          <select id="cf-subject" name="topic">
             <option value="">Select a topic</option>
-            <option value="realty">Real Estate</option>
-            <option value="cyber">Cybersecurity / IT</option>
-            <option value="photography">Photography</option>
-            <option value="statements">Statements / Apparel</option>
-            <option value="general">General Inquiry</option>
+            <option value="Real Estate">Real Estate</option>
+            <option value="Technology / IT">Technology / IT</option>
+            <option value="Photography">Photography</option>
+            <option value="Statements / Apparel">Statements / Apparel</option>
+            <option value="General Inquiry">General Inquiry</option>
           </select>
         </div>
         <div class="contact-form__group">
-          <label for="cf-message">Message</label>
-          <textarea id="cf-message" name="message" placeholder="Tell me about your project or question..." required></textarea>
+          <label for="cf-message">Your message</label>
+          <textarea id="cf-message" name="message" placeholder="A few words about what you have in mind." required></textarea>
         </div>
-        <button type="submit" class="btn btn--solid-black" style="align-self: flex-start;">Send Message →</button>
-        <p class="contact-form__delivery" style="font-size:0.8rem; margin-top:0.5rem;">Your message will be sent to <a href="mailto:inquiries@hamza.am">inquiries@hamza.am</a>. You may be asked to complete a spam check.</p>
+        <div class="contact-form__submit-row">
+          <button id="connect-submit" type="submit" class="btn btn--solid-black">Send your note</button>
+          <p class="contact-form__privacy">Your information will only be used to respond to your inquiry.</p>
+        </div>
+        <p class="contact-form__status" id="connect-status" role="status" aria-live="polite"></p>
       </form>
 
     </div>
@@ -407,5 +523,47 @@ if(reduce.matches){stop();show(0,false)}else run();
 
 
   <script src="js/main.js"></script>
+  <script>
+    (function () {
+      const form = document.getElementById("connect-form");
+      if (!form) return;
+      const status = document.getElementById("connect-status");
+      const button = document.getElementById("connect-submit");
+      const endpoint = "https://api.hamza.am/api/lets-connect";
+
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+        status.textContent = "";
+        status.dataset.state = "";
+        if (!form.reportValidity()) return;
+
+        const fields = new FormData(form);
+        button.disabled = true;
+        button.textContent = "Sending…";
+        try {
+          const response = await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              fullName: String(fields.get("fullName") || "").trim(),
+              email: String(fields.get("email") || "").trim(),
+              topic: String(fields.get("topic") || "").trim(),
+              message: String(fields.get("message") || "").trim(),
+              website: String(fields.get("website") || "")
+            })
+          });
+          if (!response.ok) throw new Error("Submission failed");
+          form.reset();
+          status.textContent = "Your note is on its way. Thank you for reaching out.";
+        } catch (_) {
+          status.dataset.state = "error";
+          status.textContent = "Your note could not be sent just now. Please try again in a moment.";
+        } finally {
+          button.disabled = false;
+          button.textContent = "Send your note";
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
